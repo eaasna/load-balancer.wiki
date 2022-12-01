@@ -2,6 +2,7 @@
   - Discussing PRs
   - Integrate load balancer to valik, at the end
     -> should be activated by a special flag
+  - copy quard_queue.hpp to valik.
   
   
 ## Date 24.11.2022, Participants: @eaasna, @SGSSGene
