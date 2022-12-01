@@ -3,6 +3,7 @@
   - Integrate load balancer to valik, at the end
     -> should be activated by a special flag
   - copy quard_queue.hpp to valik.
+  - could add the load balancer as an extra argument to local_prefilter function: https://github.com/eaasna/valik/blob/master/include/valik/search/local_prefilter.hpp
   
   
 ## Date 24.11.2022, Participants: @eaasna, @SGSSGene
