@@ -1,3 +1,9 @@
+## Date 01.12.2022, Participants: @eaasna, @SGSSGene
+  - Discussing PRs
+  - Integrate load balancer to valik, at the end
+    -> should be activated by a special flag
+  
+  
 ## Date 24.11.2022, Participants: @eaasna, @SGSSGene
  - Discussed the valik <-> stellar structure
    -> Get something running and gather experiences and feels for the planned system
