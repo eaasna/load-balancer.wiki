@@ -4,7 +4,8 @@
     -> should be activated by a special flag
   - copy quard_queue.hpp to valik.
   - could add the load balancer as an extra argument to local_prefilter function: https://github.com/eaasna/valik/blob/master/include/valik/search/local_prefilter.hpp
-  - add sequence names and the sequence itself to the cart_queue.
+  - add sequence names and the sequence itself to the cart_queue. (@SGSSGene)
+  - integrate lambda to local_prefilter (@SGSSGene)
   
   
 ## Date 24.11.2022, Participants: @eaasna, @SGSSGene
