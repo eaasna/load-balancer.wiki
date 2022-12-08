@@ -1,3 +1,25 @@
+## Date 08.12.2022, Participants: @eaasna, @SGSSGene
+ - Discussed dream_stellar email from marcel → decided to wait for a meeting
+ - @eaasna: finished splitting, it is a new subcommand `valik split` which allows splitting sequence files into partial overlapping segments
+ - @eaasna: is still working on match consolidation
+ - @SGSSGene: was lazy, didn't do his stuff, look at meeting from 01.12.2022 → promise to them next week.
+ Ideas what do we want?:
+  - We want a system with following flow: reads → valik filters → stellar aligns → gff output
+    We want to make it possible to run these on multiple machines (distributed workflow) in a concurrent manner.
+    Main target is: run valik(prefilter) on one machine, load balance its result, run alignment on multiple machines.
+  
+
+                     → dream stellar → gff output
+    input → valik                                  → consolidated → single gff output
+                     → dream stellar → gff output
+
+
+
+    
+   
+
+
+ 
 ## Date 01.12.2022, Participants: @eaasna, @SGSSGene
   - Discussing PRs
   - Integrate load balancer to valik, at the end
