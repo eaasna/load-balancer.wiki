@@ -8,11 +8,11 @@
     We want to make it possible to run these on multiple machines (distributed workflow) in a concurrent manner.
     Main target is: run valik(prefilter) on one machine, load balance its result, run alignment on multiple machines.
   
-
+```
                      → dream stellar → gff output
     input → valik                                  → consolidated → single gff output
                      → dream stellar → gff output
-
+```
 
 
     
