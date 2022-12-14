@@ -5,6 +5,7 @@ Topic: state of dream stellar
 ![whiteboard](https://user-images.githubusercontent.com/456045/207612702-cc92476d-3368-44b4-8d14-7c9ac3e911d0.png)
  - separating stellar and valik+load-balancer sounds interesting to everyone.
  - Output of stellar in a concurrent environment is not deterministic.
+ - use https://github.com/marehr/dream_stellar - master branch
  
 
 
