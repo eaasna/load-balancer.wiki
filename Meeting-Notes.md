@@ -1,3 +1,12 @@
+## Date 14.12.2022, Participants: @eassna, @marehr, @SGSSGene
+Topic: state of dream stellar
+ - dream stellar: what are the improvements?
+    - fixing bug for concurrence access (some threading issue)
+![whiteboard](https://user-images.githubusercontent.com/456045/207612702-cc92476d-3368-44b4-8d14-7c9ac3e911d0.png)
+ - separating stellar and valik+load-balancer sounds interesting to everyone.
+ 
+
+
 ## Date 08.12.2022, Participants: @eaasna, @SGSSGene
  - Discussed dream_stellar email from marcel → decided to wait for a meeting
  - @eaasna: finished splitting, it is a new subcommand `valik split` which allows splitting sequence files into partial overlapping segments
