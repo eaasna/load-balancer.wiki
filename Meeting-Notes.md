@@ -2,7 +2,7 @@
 Topic: state of dream stellar
  - dream stellar: what are the improvements?
     - fixing bug for concurrence access (some threading issue)
-![whiteboard](https://user-images.githubusercontent.com/456045/207612702-cc92476d-3368-44b4-8d14-7c9ac3e911d0.png)
+![stellar](https://user-images.githubusercontent.com/456045/207620548-e208984a-8c0c-40f9-a39a-3160a5d55db1.png)
  - separating stellar and valik+load-balancer sounds interesting to everyone.
  - Output of stellar in a concurrent environment is not deterministic.
  - use https://github.com/marehr/dream_stellar - master branch
