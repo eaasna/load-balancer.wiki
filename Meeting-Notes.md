@@ -1,4 +1,16 @@
-## Date 14.12.2022, Participants: @eassna, @marehr, @SGSSGene
+## Date 20.01.2023, Participants: @eaasna, @SGSSGene
+ - Discussed: ignore overlapping bug, if overlap of segments is smaller than minLen (overlap of k should be enough, but it isn't for some reason).
+ - Discussed: @eaasna remove parallelism from dream_stellar
+ - Discussed: @eaasna changed made my @marehr are exactly what we need
+ - Discussed: stellar seeds on segments, but extends on reference, this reduced match consolidation edge catches
+ - Discussed: HIBF is awesome as well as HyperLogLogSketch(?), but not our priority
+ - Todo: @SGSSGene will move load-balancer content (only the interesting stuff) to valik.
+ - Todo: @eaasna a bookkeeping detail about the index and position while valik is working with names
+ - Todo: @eaasna new  simplified match consolidation (manly getting rid off duplicates)
+
+ 
+
+## Date 14.12.2022, Participants: @eaasna, @marehr, @SGSSGene
 Topic: state of dream stellar
  - dream stellar: what are the improvements?
     - fixing bug for concurrence access (some threading issue)
